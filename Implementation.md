@@ -32,9 +32,15 @@ The first line `# version: 1` serves updating purposes. If in future releases of
 
 ## executables.py
 
-In my vision, if the developer wants to have full control on what the user can do and when, the projects executable files should not be readily provided. Instead, executable files should be created during the installation process and properly linked to the Python's executable (dependencies).
+By design (but not mandatorily), Tree-of-Life executable files are Python scripts.
+
+> Tree-of-Life is designed to serve Python-based or Python-dependent projects.
+
+In my vision, if the developer wants to have full control on what the user can do and when, the projects executable files should not be readily available. Instead, executable files should be created during the installation process and properly linked to the Python's executable (dependencies).
 
 To accomplish this, Tree-of-Life is designed such that the executable scripts should be written as raw strings in the `executables.py` file and having a formatter sign `#! {}` where the _shebang_ will be inserted. The `executables.py` file is a very easy to read and provides executable templates for you to configure according to your project needs.
+
+Read more on the executable files [here](https://github.com/joaomcteixeira/Tree-of-Life/wiki/Workflow#the-executable-files).
 
 ### The Updater script
 
