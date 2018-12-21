@@ -12,7 +12,7 @@ The aim of Tree-of-Life is to setup the host project (installation) in the users
 python tree_of_life.py
 ```
 
-Python itself provides a flawless interface between developers and the different OS platforms, therefore, Tree-of-Life is written fully in Python an is compatible with Python 2.7 and 3.x series. I consider safe to rely on Python because nowadays (year 2018) virtually every computer has Python installed and the above command can be executed straightforwardly; installing Python from scratch in the user's computer lies outside this project.
+Tree-of-Life aims to be platform independent. Python itself provides a flawless interface between developers and the different OS platforms, therefore, Tree-of-Life is written fully in Python an is compatible with Python 2.7 and 3.x series. I consider safe to rely on Python because nowadays (year 2018) virtually every computer has Python installed and the above command can be executed straightforwardly; installing Python from scratch in the user's computer lies outside this project.
 
 You are invited to read the `tree_of_life.py` to understand its workflow from the developers point of view.
 
