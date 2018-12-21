@@ -33,6 +33,40 @@ From the user's point of view, the installation workflow is as follows:
         1. if the Python ENV was installed, points to that env
         1. if no Python was installed, points to the current Python executable
     1. In _manuall_ installations, _shebangs_ should also be configured by the user
+    1. _exec_ files are given executable permissions system wide.
 1. Creates the `installation_vars.py` file. This file registers all installation variables that are required for _updating_ purposes.
 
 ## Updater
+
+Tree-of-Life provides an _updater_ script to allow the user to keep up to date with the host project's latest version. The _updater_ is part of the executable files and is created during the installation process.
+
+The updater was designed to keep the user's installation up to date with the developers GitHub project. But, by no means is restricted to a GitHub project. By default, the updater simply requires a web link to a ZIP file containing the project. You can read the _updater_ workflow in the `update_script_code` variable inside `executable.py`.
+
+From the user's point of view, the update routines are as follow:
+
+1. Downloads the latest version of the software
+1. Unpacks it to a temporary folder
+1. Removes the previous version (its folders)
+1. Moves the new version files to the project installation folder
+1. If the installation was performed in _automatic_ mode:
+    1. checks if the ENV needs to be updated, if yes, updates it
+1. Rebuilds the executable files. In this way, these are also updated
+1. Rebuilds the `installations_vars.py`
+
+Read more on the updater script [here]().
+
+## The executable files
+
+By design (but not mandatory) Tree-of-Life executable files are Python scripts.
+
+> Tree-of-Life is designed to serve Python-based or Python-dependent projects.
+
+Tree-of-Life uses _shebangs_ to point the executable files to the project's Python ENV, that is, to the correct Python interpreter.
+
+For UNIX systems the executable files are created without extension, so that the user is naturally driven to execute them as follows:
+
+```
+./exec_1
+```
+
+On Windows, executable files are created with the `.py` extension (by default). However, they should not be executed with `$ python exec_1.py`, because in this way the called Python interpreter will prevail in disregard of the _shebang_. You sould warn the users to use `$ exec_1.py` directly, so that the system will use the Python ENV pointed by the _shebang_.

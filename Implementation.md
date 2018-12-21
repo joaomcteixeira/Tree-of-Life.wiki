@@ -36,9 +36,11 @@ In my vision, if the developer wants to have full control on what the user can d
 
 To accomplish this, Tree-of-Life is designed such that the executable scripts should be written as raw strings in the `executables.py` file and having a formatter sign `#! {}` where the _shebang_ will be inserted. The `executables.py` file is a very easy to read and provides executable templates for you to configure according to your project needs.
 
-Also, and **updater** script is provided in the `executables.py`. You can use it _almost_ straightforward in your project, or alter it if needed. To complete the configuration of the updating routines you should update the first hidden `_` variables in the `updater.py` file, so that the updater correctly points to your project.
+### The Updater script
 
-Read more on the updater script [here]().
+Also, an **updater** script is provided in the `executables.py`. You can use it _almost as it is_ in your project, or alter it if needed. To complete the configuration of the updating routines you should update the first hidden `_` variables in the `updater.py` file, so that the updater correctly points to your project specifications - variables in `updater.py` are self-explanatory.
+
+The `_folders_to_remove` variable lists the name of the folders of the project that should be removed prior to copying the new version unpacked files.
 
 ## License headers
 
