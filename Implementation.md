@@ -1,1 +1,39 @@
-hello
+This Wiki page is written for software developers that must reach a broad user audience and whose projects are Python dependent.
+
+# The architecture of Tree-of-Life
+
+The architecture of Tree-of-Life is straightforward. I invite you to read through the `tree_of_life.py` script to understand the installation process and its dependencies. You are also invited to read the main [README](https://github.com/joaomcteixeira/Tree-of-Life/blob/master/README.md) file where the aim of this project is explained.
+
+# How to implement Tree-of-Life in your project
+
+Tree-of-Life is composed of a main _installer_ file `tree_of_life.py` and an `install` folder, where all its dependencies and _template_ files are stored.
+
+What can and must be changed to adapt Tree-of-Life to your project:
+
+## the main installer
+
+Feel free to change the main installer name to fit your project requirements. For example, in the case of the [Farseer-NMR](https://github.com/Farseer-NMR/FarSeer-NMR) project, it was renamed to `install_farseer.py`.
+
+## the messages.py
+
+The majority of the messages that are displayed during the installation process are organized inside the `messages.py` file. Messages and titles can be formated using the `_formats*` functions. These messages provide a functional template for you to use right away. Yet, you can very easily rewrite these messages to properly fit your project.
+
+There is also a BIG BANNER that can be used, find it at the end of the file.
+
+## system.py
+
+`system.py` file contain general variables that aid and guide the installation process, you may wish to adjust them if necessary.
+
+## template_env.yml
+
+This file describes the Anaconda Python environment that will be installed, in other words, the dependencies of your project. Explaining and ENV file lies outside this wiki, read the Anaconda's official documentation [here](https://conda.io/docs/user-guide/tasks/manage-environments.html).
+
+The first line `# version: 1` serves updating purposes. If in future releases of your project you update its dependencies you should increase the `yml` version number (`# version: 2`) and the Tree-of-Life _updater_ script will properly update the Miniconda ENV in the user's installation folder.
+
+## executables.py
+
+If the developer wants to have full control on what the user can do and when, the projects executable files should not be readily provided. Instead, executable files should be created during the installation process and properly linked to the Python's executable (dependencies).
+
+To accomplish this, Tree-of-Life is designed such that the executable script should be written as raw strings in the `executables.py` file and having a formatter sign `{}` where the _shebang_ will be inserted. The `executables.py` file is a very easy to read file and provives a template for you to configure it according to your project needs.
+
+Also, and **updater** script is already provided in the `executables.py`. You can use it _almost_ straightforward in your project, or alter it if needed. To complete the configuration of the updating routines you should update the first hidden `_` variables in the `updater.py` file, so that the updater points to your project.
