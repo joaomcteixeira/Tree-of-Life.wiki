@@ -53,7 +53,7 @@ From the user's point of view, the update routines are as follow:
 1. Rebuilds the executable files. In this way, these are also updated
 1. Rebuilds the `installations_vars.py`
 
-Read more on the updater script [here]().
+Read more on the updater script [here](https://github.com/joaomcteixeira/Tree-of-Life/wiki/Implementation#the-updater-script).
 
 ## The executable files
 
