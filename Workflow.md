@@ -1,5 +1,37 @@
 # The Tree-of-Life's Workflow
 
+Tree-of-Life is designed to serve Python-based or Python-dependent projects. Once executed, it installs a system independent Python distribution (via Miniconda) and the required Python libraries (dependencies) of the host project. Also, its architecture allows the developer to configure the project's executable files that are configured accordingly to the dependencies and consequently become available for the user after installation.
+
+Read on how to implement Tree-of-Life in your project [here](https://github.com/joaomcteixeira/Tree-of-Life/wiki/Implementation).
+
 ## Installation
+
+The aim of Tree-of-Life is that to setup the host project (installation), users should simply type:
+
+```
+python tree_of_life.py
+```
+
+Python itself provides a flawless interface between developers and the different OS platforms, therefore, Tree-of-Life is written fully in Python an is compatible with Python 2.7 and 3.x series. I consider safe to rely on Python because nowadays (year 2018) virtually every computer has Python installed and the above command can be executed straightforwardly; installing Python from scratch in the user's computer lies outside this project.
+
+You are invited to read the `tree_of_life.py` to understand its workflow from the developers point of view.
+
+From the user point of view, the installation workflow is as follows:
+
+1. Queries user if to install the Python-dependencies _automatically_ or _manually_.
+    1. If, _automatic_:
+        1. checks available disk space
+        1. checks if previous Miniconda installation exists
+        1. Installs the latest version of Miniconda locally in the projects folder and according to the user's platform
+        1. installs the project's Python env as described in the `yml` file inside the `install` folder
+    1. If, _manual_:
+        1. warns the user that he/she must install the required dependencies
+        1. Does NOT install any Python package
+1. Creates the executable files following the `executables.py` file
+    1. _exec_ files are linked to the project's Python dependencies via _shebang_
+    1. the _shebang_ is defined in agreement to the previous query.
+        1. if the Python ENV was installed, points to that env
+        1. if no Python was installed, points to the current Python executable.
+1. Creates the `installation_vars.py` file. This file registers all installation variables that are required for _updating_ purposes.
 
 ## Updater
