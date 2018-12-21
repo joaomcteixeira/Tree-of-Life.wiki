@@ -1,12 +1,12 @@
 # The Tree-of-Life's Workflow
 
-Tree-of-Life is designed to serve Python-based or Python-dependent projects. Once executed, it installs a system independent Python distribution (via Miniconda) and the required Python libraries (dependencies) of the host project. Also, its architecture allows the developer to configure the project's executable files that are configured accordingly to the dependencies and consequently become available for the user after installation.
+Tree-of-Life is designed to serve Python-based or Python-dependent projects. Once executed, it installs a system independent Python distribution (via Miniconda) and the required Python libraries (dependencies) of the host project. Also, its architecture allows the developer to write the project's executable files that are configured accordingly to the project's dependencies and consequently made available for the user after installation.
 
 Read on how to implement Tree-of-Life in your project [here](https://github.com/joaomcteixeira/Tree-of-Life/wiki/Implementation).
 
 ## Installation
 
-The aim of Tree-of-Life is that to setup the host project (installation), users should simply type:
+The aim of Tree-of-Life is to setup the host project (installation) in the users computer with the minimum effort from the user by providing _single-click_ installation:
 
 ```
 python tree_of_life.py
