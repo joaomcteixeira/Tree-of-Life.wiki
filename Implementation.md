@@ -1,4 +1,4 @@
-This Wiki page is written for software developers that must reach a broad user audience without programming skills and whose projects are Python dependent.
+This Wiki page is written for software developers whose projects are Python dependent and that must reach a broad user audience that lacks, and is not requested to have, programming skills.
 
 # The architecture of Tree-of-Life
 
