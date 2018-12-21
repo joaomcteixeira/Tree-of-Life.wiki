@@ -35,6 +35,7 @@ From the user's point of view, the installation workflow is as follows:
     1. In _manuall_ installations, _shebangs_ should also be configured by the user
     1. _exec_ files are given executable permissions system wide.
 1. Creates the `installation_vars.py` file. This file registers all installation variables that are required for _updating_ purposes.
+1. All installation output regarding _information_ and _debugging_ purposes is written to a `.log` file.
 
 ## Updater
 
@@ -52,6 +53,7 @@ From the user's point of view, the update routines are as follow:
     1. checks if the ENV needs to be updated, if yes, updates it
 1. Rebuilds the executable files. In this way, these are also updated
 1. Rebuilds the `installations_vars.py`
+1. All updater output regarding _information_ and _debugging_ purposes is written to a `.log` file.
 
 Read more on the updater script [here](https://github.com/joaomcteixeira/Tree-of-Life/wiki/Implementation#the-updater-script).
 
