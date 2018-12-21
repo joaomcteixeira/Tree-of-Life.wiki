@@ -6,7 +6,7 @@ The architecture of Tree-of-Life is straightforward. I invite you to read throug
 
 # How to implement Tree-of-Life in your project
 
-Tree-of-Life is composed of a main _installer_ file `tree_of_life.py` and an `install` folder where all its dependencies and _template_ files are stored.
+Tree-of-Life is composed of a main _installer_ file `tree_of_life.py` and an `install` folder where all its dependencies and _template_ files are stored. To implement Tree-of-Life in your project copy this project's files to your repository, always according to [this project license](https://github.com/joaomcteixeira/Tree-of-Life/blob/master/LICENSE).
 
 What can and must be changed to adapt Tree-of-Life to your project:
 
@@ -42,4 +42,4 @@ Read more on the updater script [here]().
 
 ## License headers
 
-Alter the license headers accordingly to [this project license](https://github.com/joaomcteixeira/Tree-of-Life/blob/master/LICENSE) so that a reference to the official work is made and the changes you have implemented are identified.
+Alter the license headers according to [this project license](https://github.com/joaomcteixeira/Tree-of-Life/blob/master/LICENSE) so that a reference to the official work is made and the changes you have implemented are identified.
