@@ -22,7 +22,15 @@ There is also a BIG BANNER that is displayed as advertising header of the softwa
 
 ## system.py
 
-`system.py` file contain general variables that aid and guide the installation process, you may wish to adjust them if necessary.
+`system.py` file contain general variables that aid and guide the installation process, you may wish to adjust them if necessary. The most relevant are:
+
+```python
+software_name = "TreeOfLife"
+software_version = (1, 0, 0)  # v1.0.0
+min_space_allowed = 3  # min GB required to install your software
+```
+
+The `software_name` variable is applied to the messages, therefore, changing this variable will change the software name output in all related messages.
 
 ## template_env.yml
 
