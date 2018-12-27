@@ -1,5 +1,5 @@
 ```
-Updated: +v1.1.0
+Updated: +v1.1.2
 ```
 
 This Wiki page is written for software developers whose projects are Python dependent and that must reach a broad user audience that lacks, and is not requested to have, programming skills.
@@ -21,6 +21,8 @@ Tree-of-Life is composed of a main _installer_ file `tree_of_life.py` and an `in
 ### host project variables
 
 Configure Tree-of-Life according to your project (the host project), it's very easy, update the variables in the `host_project_vars.py`.
+
+There is also a BIG BANNER at the end which is displayed as advertising header in the beginning of the installation, change it to fit your project if desired.
 
 ### env YML file
 
@@ -54,8 +56,6 @@ Feel free to change the main installer name to fit your project requirements. Fo
 
 The majority of the messages that are displayed during the installation process are organized inside the `messages.py` file. Messages and titles can be formated using the `_formats*` functions. These messages provide a functional template for you to use right away. Yet, you can very easily rewrite these messages to properly fit your project.
 
-There is also a BIG BANNER at the end that is displayed as advertising header for the host project in the beginning of the installation, change it to fit your project if desired.
-
 ### The Updater script
 
 Also, an **updater** script is provided in the `executables.py`. The updater is ready-to-use as long as the related variables in `host_project_vars.py` are configured according to the host project. Read further [here](https://github.com/joaomcteixeira/Tree-of-Life/wiki/Workflow#updater).
@@ -65,7 +65,7 @@ Also, an **updater** script is provided in the `executables.py`. The updater is 
 Alter the license headers according to [this project license](https://github.com/joaomcteixeira/Tree-of-Life/blob/master/LICENSE) so that a reference to the official work is made and the changes you have implemented are identified. Suggestions:
 
 ```
-THIS FILE WAS ADAPTED FROM TREE-OF-LIFE PROJECT (version 1.0.0 - LGPLv3)
+THIS FILE WAS ADAPTED FROM TREE-OF-LIFE PROJECT (version 1.1.2 - LGPLv3)
 AND MODIFIED ACCORDINGLY TO THE NEEDS OF THE <your project name> PROJECT.
 
 Visit the original Tree-of-Life project at:
