@@ -1,3 +1,7 @@
+```
+Updated: +v1.1.0
+```
+
 # The Tree-of-Life's Workflow
 
 Tree-of-Life is designed to serve Python-based or Python-dependent projects. Once executed, it installs a system independent Python distribution (via Miniconda) and the required Python libraries (dependencies) of the host project. Also, its architecture allows the developer to write the project's executable files that are configured accordingly to the project's dependencies and consequently made available for the user after installation.
@@ -59,7 +63,7 @@ Read more on the updater script [here](https://github.com/joaomcteixeira/Tree-of
 
 ## The executable files
 
-By design (but not mandatorily), Tree-of-Life executable files are Python scripts.
+By design (but not mandatory), the Tree-of-Life executable files are Python scripts.
 
 > Tree-of-Life is designed to serve Python-based or Python-dependent projects.
 
